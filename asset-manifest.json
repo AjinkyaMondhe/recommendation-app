@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/recommendation-app/static/css/main.30e598ab.css",
+    "main.js": "/recommendation-app/static/js/main.6d716bea.js",
+    "static/js/389.fb8a1938.chunk.js": "/recommendation-app/static/js/389.fb8a1938.chunk.js",
+    "static/js/453.9babe0ae.chunk.js": "/recommendation-app/static/js/453.9babe0ae.chunk.js",
+    "static/js/239.a7ea091a.chunk.js": "/recommendation-app/static/js/239.a7ea091a.chunk.js",
+    "static/js/977.13f62321.chunk.js": "/recommendation-app/static/js/977.13f62321.chunk.js",
+    "static/js/732.128c82c2.chunk.js": "/recommendation-app/static/js/732.128c82c2.chunk.js",
+    "index.html": "/recommendation-app/index.html",
+    "main.30e598ab.css.map": "/recommendation-app/static/css/main.30e598ab.css.map",
+    "main.6d716bea.js.map": "/recommendation-app/static/js/main.6d716bea.js.map",
+    "389.fb8a1938.chunk.js.map": "/recommendation-app/static/js/389.fb8a1938.chunk.js.map",
+    "453.9babe0ae.chunk.js.map": "/recommendation-app/static/js/453.9babe0ae.chunk.js.map",
+    "239.a7ea091a.chunk.js.map": "/recommendation-app/static/js/239.a7ea091a.chunk.js.map",
+    "977.13f62321.chunk.js.map": "/recommendation-app/static/js/977.13f62321.chunk.js.map",
+    "732.128c82c2.chunk.js.map": "/recommendation-app/static/js/732.128c82c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30e598ab.css",
+    "static/js/main.6d716bea.js"
+  ]
+}
